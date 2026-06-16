@@ -1,0 +1,6 @@
+# Waveform backend dependencies
+# yt-dlp handles YouTube extraction + ffmpeg conversion
+yt-dlp>=2024.3.10
+
+# ffmpeg must also be installed on the server (Railway/Render/VPS)
+# Railway: add a nixpacks.toml to install it (see nixpacks.toml)

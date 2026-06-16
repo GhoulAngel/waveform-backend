@@ -1,0 +1,9 @@
+# nixpacks.toml
+# Tells Railway to install ffmpeg alongside Python
+# Drop this file in your backend folder and Railway picks it up automatically
+
+[phases.setup]
+nixPkgs = ["python311", "ffmpeg", "yt-dlp"]
+
+[start]
+cmd = "python server.py"
